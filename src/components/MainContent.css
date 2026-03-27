@@ -1,0 +1,199 @@
+.main-content {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 40px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.left-column,
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Section Styles */
+section h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+/* Skills Section */
+.skills-list {
+  list-style: none;
+}
+
+.skills-list li {
+  padding: 8px 0;
+  color: #555;
+  position: relative;
+  padding-left: 20px;
+}
+
+.skills-list li:before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #999;
+  font-weight: bold;
+}
+
+/* Education Section */
+.education-item {
+  margin-bottom: 20px;
+}
+
+.education-item h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 5px;
+  letter-spacing: 1px;
+}
+
+.degree {
+  font-size: 0.95rem;
+  color: #666;
+  font-weight: 500;
+}
+
+/* Summary Section */
+.summary-section p {
+  color: #666;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* Certificates Section */
+.certificates-list {
+  list-style: none;
+}
+
+.certificates-list li {
+  padding: 8px 0;
+  color: #555;
+  position: relative;
+  padding-left: 20px;
+  line-height: 1.5;
+}
+
+.certificates-list li:before {
+  content: "▪";
+  position: absolute;
+  left: 0;
+  color: #999;
+}
+
+/* Internship Section */
+.internship-item {
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #f0f7ff;
+  border-left: 4px solid #0066cc;
+  border-radius: 4px;
+}
+
+.internship-item h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.internship-title {
+  font-size: 0.95rem;
+  color: #0066cc;
+  margin-bottom: 8px;
+}
+
+.internship-duration {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.internship-organization {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.internship-details {
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Experience Section */
+.experience-list {
+  list-style: none;
+}
+
+.experience-list li {
+  padding: 8px 0;
+  color: #555;
+  position: relative;
+  padding-left: 20px;
+}
+
+.experience-list li:before {
+  content: "▪";
+  position: absolute;
+  left: 0;
+  color: #999;
+}
+
+/* Languages Section */
+.languages-list {
+  list-style: none;
+}
+
+.languages-list li {
+  padding: 8px 0;
+  color: #555;
+  position: relative;
+  padding-left: 20px;
+}
+
+.languages-list li:before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #999;
+}
+
+.languages-list strong {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .main-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 20px;
+  }
+
+  section h2 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-content {
+    padding: 20px;
+    gap: 20px;
+  }
+
+  section h2 {
+    font-size: 1.1rem;
+  }
+}
