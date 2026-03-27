@@ -40,8 +40,8 @@ export const About: React.FC = () => {
                 <div className="highlight-icon">🎓</div>
                 <div className="highlight-content">
                   <h3>Education</h3>
-                  <p>{portfolioData.education.degree}</p>
-                  <span>{portfolioData.education.school}</span>
+                  <p>{portfolioData.education[0]?.degree}</p>
+                  <span>{portfolioData.education[0]?.institution}</span>
                 </div>
               </div>
 

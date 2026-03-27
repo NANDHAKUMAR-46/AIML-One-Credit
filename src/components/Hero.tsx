@@ -1,10 +1,8 @@
 import React, { useEffect, useState } from 'react'
 import { portfolioData } from '../data'
-import { useTheme } from '../context/ThemeContext'
 import './Hero.css'
 
 export const Hero: React.FC = () => {
-  const { theme } = useTheme()
   const [isVisible, setIsVisible] = useState(false)
   const [currentText, setCurrentText] = useState('')
   const [currentIndex, setCurrentIndex] = useState(0)
